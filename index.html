@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxJets - Premium Private Jet Rentals</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Helvetica+Neue:wght@300;400;500;700&family=Futura:wght@300;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-icon">✈</span>
+          <span class="logo-text">LuxJets</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#fleet">Fleet</a></li>
+          <li><a href="#booking">Booking</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+        <button class="glass-btn login-btn">Login / Register</button>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Discover the world in luxury<br />with our private jet service
+        </h1>
+        <p class="hero-subtitle">
+          Experience unparalleled comfort and convenience
+        </p>
+      </div>
+
+      <!-- Booking Widget -->
+      <div class="booking-widget glass-card">
+        <div class="booking-row">
+          <div class="input-group">
+            <label>Departure Location</label>
+            <input
+              type="text"
+              placeholder="Search a location"
+              class="glass-input"
+            />
+          </div>
+          <div class="input-group">
+            <label>Arrival Location</label>
+            <input
+              type="text"
+              placeholder="Search a location"
+              class="glass-input"
+            />
+          </div>
+          <div class="input-group">
+            <label>Departure Date</label>
+            <input type="date" class="glass-input" />
+          </div>
+          <div class="input-group">
+            <label>Return Date</label>
+            <input type="date" class="glass-input" />
+          </div>
+          <button class="glass-btn primary-btn">Find a Jet →</button>
+        </div>
+      </div>
+
+      <!-- Partner Airlines -->
+      <div class="partners">
+        <div class="partner-logo">GULFSTREAM</div>
+        <div class="partner-logo">BOMBARDIER</div>
+        <div class="partner-logo">CESSNA</div>
+        <div class="partner-logo">DASSAULT</div>
+        <div class="partner-logo">EMBRAER</div>
+      </div>
+    </section>
+
+    <!-- Popular Jets Section -->
+    <section id="fleet" class="popular-jets">
+      <h2 class="section-title">Premium Jet Fleet</h2>
+      <p class="section-subtitle">
+        From light jets to ultra-long-range aircraft, carefully selected to
+        provide<br />our customers with the ultimate flying experience.
+      </p>
+
+      <div class="jets-grid">
+        <div class="jet-card glass-card">
+          <div class="jet-image"></div>
+          <div class="jet-details">
+            <h3>Gulfstream G650</h3>
+            <div class="jet-rating">★★★★★ (5.0 - 2,850 reviews)</div>
+            <div class="jet-specs">
+              <span>👥 18 Passengers</span>
+              <span>✈️ 7,500 nm</span>
+            </div>
+            <div class="jet-specs">
+              <span>🎯 Mach 0.925</span>
+              <span>🛏️ 4 Beds</span>
+            </div>
+            <div class="price-section">
+              <span class="price-label">Price</span>
+              <span class="price">$12,500 /hour</span>
+            </div>
+            <button class="glass-btn book-btn">Book Now →</button>
+          </div>
+        </div>
+
+        <div class="jet-card glass-card">
+          <div class="jet-image"></div>
+          <div class="jet-details">
+            <h3>Bombardier Global 7500</h3>
+            <div class="jet-rating">★★★★★ (4.9 - 2,230 reviews)</div>
+            <div class="jet-specs">
+              <span>👥 19 Passengers</span>
+              <span>✈️ 7,700 nm</span>
+            </div>
+            <div class="jet-specs">
+              <span>🎯 Mach 0.925</span>
+              <span>🛏️ 5 Beds</span>
+            </div>
+            <div class="price-section">
+              <span class="price-label">Price</span>
+              <span class="price">$13,000 /hour</span>
+            </div>
+            <button class="glass-btn book-btn">Book Now →</button>
+          </div>
+        </div>
+
+        <div class="jet-card glass-card">
+          <div class="jet-image"></div>
+          <div class="jet-details">
+            <h3>Citation Longitude</h3>
+            <div class="jet-rating">★★★★★ (4.7 - 1,856 reviews)</div>
+            <div class="jet-specs">
+              <span>👥 12 Passengers</span>
+              <span>✈️ 3,500 nm</span>
+            </div>
+            <div class="jet-specs">
+              <span>🎯 Mach 0.84</span>
+              <span>🛏️ 2 Beds</span>
+            </div>
+            <div class="price-section">
+              <span class="price-label">Price</span>
+              <span class="price">$7,500 /hour</span>
+            </div>
+            <button class="glass-btn book-btn">Book Now →</button>
+          </div>
+        </div>
+
+        <div class="jet-card glass-card">
+          <div class="jet-image"></div>
+          <div class="jet-details">
+            <h3>Falcon 8X</h3>
+            <div class="jet-rating">★★★★★ (4.8 - 2,120 reviews)</div>
+            <div class="jet-specs">
+              <span>👥 14 Passengers</span>
+              <span>✈️ 6,450 nm</span>
+            </div>
+            <div class="jet-specs">
+              <span>🎯 Mach 0.90</span>
+              <span>🛏️ 3 Beds</span>
+            </div>
+            <div class="price-section">
+              <span class="price-label">Price</span>
+              <span class="price">$10,000 /hour</span>
+            </div>
+            <button class="glass-btn book-btn">Book Now →</button>
+          </div>
+        </div>
+      </div>
+
+      <button class="glass-btn show-all-btn">Show all aircraft →</button>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+      <h2 class="section-title">How it works</h2>
+      <p class="section-subtitle">
+        Booking a luxury jet has never been easier. Our streamlined process
+        makes it simple for<br />you to book and confirm your aircraft of choice
+        online.
+      </p>
+
+      <div class="steps-container">
+        <div class="step">
+          <div class="step-icon">🔍</div>
+          <h3>Browse and select</h3>
+          <p>
+            Choose from our wide range of premium jets, select the pickup and
+            return dates and locations that suit you best.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-icon">📝</div>
+          <h3>Book and Confirm</h3>
+          <p>
+            Book your desired jet with just a few clicks and receive an instant
+            confirmation via email or SMS.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-icon">✈️</div>
+          <h3>Enjoy your flight</h3>
+          <p>
+            Pick up your jet at the designated location and enjoy your premium
+            flying experience with our top-quality service.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Benefits Section -->
+    <section class="services-benefits">
+      <h2 class="section-title">Our Services & Benefits</h2>
+      <p class="section-subtitle">
+        To make flying easy and hassle-free, we provide a variety of services
+        and advantages.<br />We have you covered with a variety of aircraft and
+        flexible flight terms.
+      </p>
+
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">⭐</div>
+          <h3>Premium Quality</h3>
+          <p>
+            We offer a wide range of high-quality aircraft to choose from,
+            including luxury jets, ultra-long-range, and more.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">💰</div>
+          <h3>Transparent Pricing</h3>
+          <p>
+            Our pricing is highly competitive and transparent, allowing our
+            customers to enjoy their trips without breaking the bank.
+          </p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">📅</div>
+          <h3>Flexible Booking</h3>
+          <p>
+            With our easy-to-use online booking system, customers can quickly
+            and conveniently reserve their aircraft from anywhere, anytime.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <h2 class="section-title">What Our Customers Say About Us</h2>
+      <p class="section-subtitle">
+        Here are some comments from our customers, be one of them
+      </p>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card glass-card">
+          <div class="customer-info">
+            <div class="customer-avatar">JC</div>
+            <div>
+              <h4>James Cooper</h4>
+              <p class="customer-title">Fortune 500 CEO</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "I had an incredible experience with LuxJets. The service was
+            seamless, the jet was in pristine condition, and the customer
+            service was top-notch."
+          </p>
+          <div class="rating">★★★★★</div>
+        </div>
+
+        <div class="testimonial-card glass-card featured">
+          <div class="customer-info">
+            <div class="customer-avatar">LA</div>
+            <div>
+              <h4>Leslie Alexander</h4>
+              <p class="customer-title">Lagos, Nigeria</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "I was really impressed with the level of service I received from
+            this jet rental company. The process was smooth and easy, and the
+            jet I rented was in excellent condition."
+          </p>
+          <div class="rating">★★★★★</div>
+        </div>
+
+        <div class="testimonial-card glass-card">
+          <div class="customer-info">
+            <div class="customer-avatar">MK</div>
+            <div>
+              <h4>Mary Kuchel</h4>
+              <p class="customer-title">Private Banking Director</p>
+            </div>
+          </div>
+          <p class="testimonial-text">
+            "LuxJets truly stands out. From their convenient online booking
+            system to their prompt pickup and drop-off service, everything was
+            convenient and stress-free."
+          </p>
+          <div class="rating">★★★★★</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download App Section -->
+    <section class="download-app">
+      <div class="download-content">
+        <div class="download-text">
+          <span class="download-label">DOWNLOAD</span>
+          <h2>
+            Download LuxJets<br />App for <span class="underline">FREE</span>
+          </h2>
+          <p>For faster, easier booking and exclusive deals.</p>
+          <div class="app-buttons">
+            <button class="app-store-btn glass-btn">
+              <span>📱</span>
+              <div>
+                <small>Download on the</small>
+                <strong>App Store</strong>
+              </div>
+            </button>
+            <button class="google-play-btn glass-btn">
+              <span>▶️</span>
+              <div>
+                <small>Get it on</small>
+                <strong>Google Play</strong>
+              </div>
+            </button>
+          </div>
+        </div>
+        <div class="phone-mockup">
+          <div class="phone-screen glass-card">
+            <div class="screen-header">
+              <span>9:41</span>
+              <span>⚡ 📶 📊</span>
+            </div>
+            <div class="screen-content">
+              <h3>← Select Jet</h3>
+              <p>Select the jet category you want to fly.</p>
+              <div class="jet-preview"></div>
+              <button class="glass-btn">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-logo">
+            <span class="logo-icon">✈</span>
+            <span class="logo-text">LuxJets</span>
+          </div>
+          <p>
+            We are a private jet rental service that has been helping clients in
+            each region to commence with us to assist in your trip to meetings,
+            events, holidays or long trips.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link">📧</a>
+            <a href="#" class="social-link">📱</a>
+            <a href="#" class="social-link">💼</a>
+            <a href="#" class="social-link">📷</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Info</a></li>
+            <li><a href="#">Our Service</a></li>
+            <li><a href="#">Career</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">Charter Transfers</a></li>
+            <li><a href="#">Ride-Hailing</a></li>
+            <li><a href="#">Corporate Accounts</a></li>
+            <li><a href="#">Hourly Rentals</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Work Hours</h4>
+          <p>🕐 9 AM - 5 PM, Monday - Saturday</p>
+          <p>📞 +234 (810) 345-9000</p>
+          <p class="support-text">
+            Our Support and Sales team is available 24 /7 to answer your queries
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright © 2024 LuxJets | Design by egbon nla</p>
+        <div class="footer-links">
+          <a href="#">Terms of Use</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
